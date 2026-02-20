@@ -1,0 +1,13 @@
+[package]
+name = "llm-ui"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+llm-cli = { path = "../llm-cli" }
+async-trait = "0.1"
+crossterm="*"
+ratatui="*"
+tokio = { version = "*", features = ["macros", "rt-multi-thread"] }
+async-stream = "0.3"
+futures="*"
